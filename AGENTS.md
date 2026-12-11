@@ -13,5 +13,5 @@
 - 디자인: 진한 남색, 두부색, 노랑, 분홍, 코발트, 하늘색 블록. 제목 글꼴 Black Han Sans. 스크롤 효과는 public/scrollcraft.js 엔진(수정 금지)을 씀.
 - 스타터의 /admin 화면과 서버 코드는 손대지 않고 남겨 둠(이 사이트는 사용하지 않음).
 - GitHub: 사용자 계정 Hong-Iron 의 공개 저장소 tofu-to-the-moon 에 올림. GitHub Pages 주소 https://smash-univ.app/tofu-to-the-moon/ (사용자 계정에 이미 연결된 도메인 smash-univ.app 아래로 열림. hong-iron.github.io 주소도 이리로 넘어옴)
-- 링크 미리보기 썸네일: public/og.jpg(1600x800). 원본은 og/og.html, 미리보기 서버가 켜진 상태에서 og/render.mjs 로 다시 뽑음. index.html 의 og:url, og:image 는 위 Pages 주소로 고정돼 있어 주소가 바뀌면 같이 바꿔야 함. 아이콘은 public/favicon.svg(웃는 두부).
+- 링크 미리보기 썸네일: public/og.jpg(1600x800). 원본은 og/og.html, 미리보기 서버가 켜진 상태에서 og/render.mjs 로 다시 뽑음. index.html 의 og:url, og:image 는 위 Pages 주소로 고정돼 있어 주소가 바뀌면 같이 바꿔야 함. 아이콘은 public/favicon.svg(남색 바탕 웃는 두부, 분홍 행성). og/icons.mjs 로 ico, PNG, 아이폰 홈 화면 아이콘을 다시 뽑음(Safari, 카카오톡은 SVG 아이콘을 못 씀).
 - main 에 올리면 GitHub Actions(.github/workflows/pages.yml)가 하위 경로(/tofu-to-the-moon/)로 빌드해 Pages 에 자동 게시함. 그래서 사진 경로는 BASE_URL 을 붙여 씀.
