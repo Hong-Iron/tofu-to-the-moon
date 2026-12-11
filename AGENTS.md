@@ -12,5 +12,5 @@
 - 사진 4장(public/img)은 생성 이미지. 사진 안에 글자 없음.
 - 디자인: 진한 남색, 두부색, 노랑, 분홍, 코발트, 하늘색 블록. 제목 글꼴 Black Han Sans. 스크롤 효과는 public/scrollcraft.js 엔진(수정 금지)을 씀.
 - 스타터의 /admin 화면과 서버 코드는 손대지 않고 남겨 둠(이 사이트는 사용하지 않음).
-- GitHub: 사용자 계정 Hong-Iron 의 공개 저장소 tofu-to-the-moon 에 올림. GitHub Pages 주소 https://hong-iron.github.io/tofu-to-the-moon/
+- GitHub: 사용자 계정 Hong-Iron 의 공개 저장소 tofu-to-the-moon 에 올림. GitHub Pages 주소 https://smash-univ.app/tofu-to-the-moon/ (사용자 계정에 이미 연결된 도메인 smash-univ.app 아래로 열림. hong-iron.github.io 주소도 이리로 넘어옴)
 - main 에 올리면 GitHub Actions(.github/workflows/pages.yml)가 하위 경로(/tofu-to-the-moon/)로 빌드해 Pages 에 자동 게시함. 그래서 사진 경로는 BASE_URL 을 붙여 씀.
